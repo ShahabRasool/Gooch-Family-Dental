@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Difference Between SureSmile and Invisalign - Birmingham, AL</title>
+  <meta name="description" content="Dentists at Gooch Family Dental offer SureSmile as a discreet alternative to braces. Here we discuss the differences between Invisalign and SureSmile. If you are interested in learning more about Sure" />
+  <meta name="theme-color" content="#152019" />
+  <link rel="icon" sizes="196x196" href="https://einstein-clients.imgix.net/5061/401329/original.jpg?auto=format,compress&w=196&h=196&dpr=1" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://einstein-clients.imgix.net/5061/401329/original.jpg?auto=format,compress&w=180&h=180&dpr=1" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Difference Between SureSmile and Invisalign - Birmingham, AL" />
+  <meta property="og:description" content="Dentists at Gooch Family Dental offer SureSmile as a discreet alternative to braces. Here we discuss the differences between Invisalign and SureSmile. If you are interested in learning more about Sure" />
+  <meta property="og:image" content="https://einstein-clients.imgix.net/5061/509190/original.jpg?auto=format,compress&fit=crop&w=1200&h=630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://einstein-clients.imgix.net" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <!--
+    LINKS NOTE (design-approval build):
+    Pages of this site link to each other locally (services/, doctors/, blog/, gallery.html …).
+    Links to outside services (Facebook, Instagram, Google Maps, CareCredit, Kleer) point to "#";
+    the real destination is kept in data-live-href="…" so it can be switched on after approval:
+      document.querySelectorAll('[data-live-href]').forEach(a => a.href = a.dataset.liveHref);
+    Phone (tel:) links and in-page section anchors work as normal.
+  -->
+
+  <!-- Tailwind v4 (browser build for the static demo; swap for a compiled build in production) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    /* Palette built from the logo: black tooth + leaf green (#82BC6E) */
+    @theme {
+      --color-ink: #152019;
+      --color-ink-soft: #23332a;
+      --color-brand: #3e7b35;      /* buttons / links on light bg (5.1:1 with white) */
+      --color-brand-dark: #2e5f27;
+      --color-leaf: #82bc6e;       /* logo green — accents on dark bg */
+      --color-leaf-soft: #d9ebcf;
+      --color-cream: #f6f4ee;
+      --color-sand: #ebe7dc;
+      --color-mist: #e8f0e3;
+      --color-star: #f5b301;
+      --font-display: "Newsreader", Georgia, serif;
+      --font-sans: "Bricolage Grotesque", system-ui, sans-serif;
+    }
+    @layer base {
+      body { @apply bg-cream text-ink font-sans antialiased; }
+      ::selection { @apply bg-leaf text-ink; }
+      summary::-webkit-details-marker { display: none; }
+      fieldset { min-width: 0; }
+      [id] { scroll-margin-top: 6.5rem; }
+    }
+
+    /* ---------- components ---------- */
+    .eyebrow { @apply text-sm font-semibold uppercase tracking-[.2em] text-brand; }
+    .eyebrow-dark { @apply text-sm font-semibold uppercase tracking-[.2em] text-leaf; }
+    .h2 { @apply mt-4 font-display text-4xl leading-[1.08] sm:text-5xl lg:text-[3.5rem]; }
+    .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-semibold transition; }
+    .btn-primary { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-semibold transition bg-brand px-7 py-4 text-white hover:bg-brand-dark; }
+    .btn-primary.hidden { display: none; }
+    .btn-arrow { @apply grid size-7 place-items-center rounded-full bg-white/20 transition group-hover:translate-x-0.5; }
+
+    .nav-link { @apply relative z-10 whitespace-nowrap rounded-full px-3.5 py-2 text-[15px] font-medium text-ink/80 transition-colors hover:text-ink aria-[current=true]:text-ink; }
+    .nav-link[aria-expanded="true"] { @apply text-ink; }
+    .mega { @apply invisible absolute inset-x-0 top-full mt-2 translate-y-2 opacity-0 transition duration-200; }
+    .mega[data-open] { @apply visible translate-y-0 opacity-100; }
+    .mega-link { @apply block rounded-2xl p-3 transition hover:bg-mist; }
+
+    .proc { @apply relative block overflow-hidden rounded-[1.75rem] bg-ink-soft; }
+    .proc img { @apply aspect-[6/7] w-full object-cover opacity-85 transition duration-700; }
+    .proc:hover img, .proc:focus-visible img { @apply scale-105 opacity-100; }
+    .proc::after { content: ""; @apply absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-transparent; }
+    .proc .proc-body { @apply absolute inset-x-0 bottom-0 z-10 p-4 sm:p-5; }
+    .proc .proc-desc { @apply mt-1 hidden text-sm text-cream/75 sm:block sm:max-h-0 sm:overflow-hidden sm:opacity-0 sm:transition-all sm:duration-500; }
+    .proc:hover .proc-desc, .proc:focus-visible .proc-desc { @apply sm:max-h-16 sm:opacity-100; }
+    .filter-btn { @apply whitespace-nowrap rounded-full px-5 py-2 text-sm font-semibold text-cream/75 transition hover:text-cream aria-pressed:bg-cream aria-pressed:text-ink; }
+    .chip { @apply rounded-full bg-white/10 px-4 py-2 text-sm text-cream/90 ring-1 ring-white/10; }
+
+    .field { @apply w-full rounded-2xl border border-ink/15 bg-white px-4 py-3.5 outline-none transition focus:border-brand focus:bg-white focus:ring-4 focus:ring-brand/15; }
+    .choice { @apply cursor-pointer rounded-2xl border border-ink/15 p-4 transition hover:border-ink/30 has-[:checked]:border-brand has-[:checked]:bg-brand/5 has-[:checked]:ring-1 has-[:checked]:ring-brand has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand/20; }
+    .step-dot { @apply grid size-8 place-items-center rounded-full border border-ink/15 text-sm font-semibold transition; }
+    .social { @apply grid size-10 place-items-center rounded-full transition; }
+
+    .pay-tab { @apply inline-flex items-center gap-2 rounded-full bg-white/5 px-5 py-3 text-sm font-semibold text-cream/80 ring-1 ring-white/10 transition hover:bg-white/10 aria-selected:bg-leaf aria-selected:text-ink aria-selected:ring-leaf; }
+    .pay-card { transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s, opacity .5s; }
+    .pay-card.is-dim { opacity: .55; }
+    .pay-card.is-focus { box-shadow: 0 0 0 2px var(--color-leaf), 0 30px 80px -30px rgba(0,0,0,.6); }
+    .tilt { perspective: 900px; } .tilt > div { transition: transform .4s ease; transform: rotateY(-12deg) rotateX(6deg); } .tilt:hover > div { transform: none; }
+    .filter-pill { @apply whitespace-nowrap rounded-full px-5 py-2 text-sm font-semibold text-ink/65 transition hover:text-ink aria-pressed:bg-ink aria-pressed:text-cream; }
+    .ba { --pos: 50%; }
+    .ba .ba-before { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+    .ba .ba-line { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; transform: translateX(-50%); background: #fff; box-shadow: 0 0 20px rgba(0,0,0,.35); pointer-events: none; }
+    .ba .ba-knob { position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 3rem; height: 3rem; transform: translate(-50%, -50%); border-radius: 9999px; background: #fff; color: var(--color-ink); font-weight: 700; box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+    .ba .ba-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+    .ba:has(.ba-range:focus-visible) { outline: 3px solid var(--color-leaf); outline-offset: 3px; }
+    .cert { @apply relative flex flex-col items-center gap-3 overflow-hidden rounded-[1.75rem] bg-gradient-to-b from-white/10 to-white/[.03] px-6 pb-6 pt-10 text-center ring-1 ring-white/15 transition duration-300 hover:-translate-y-1 hover:ring-leaf/60; }
+    .cert::before { content: ""; position: absolute; inset: .5rem; border-radius: 1.35rem; border: 1px dashed rgb(130 188 110 / .35); pointer-events: none; }
+    .cert-badge { @apply absolute right-4 top-4 rounded-full bg-leaf px-2.5 py-0.5 text-[11px] font-semibold text-ink; }
+    .cert-name { @apply mt-2 font-display text-lg leading-tight text-cream; }
+    .cert-sub { @apply text-[11px] font-semibold uppercase tracking-[.2em] text-leaf; }
+    .glass { @apply bg-white/10 ring-1 ring-white/20 backdrop-blur-xl; }
+    .grain::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .09; mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+    /* ---------- motion ---------- */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0s); }
+    .reveal.is-visible { opacity: 1; transform: none; }
+    .rotator { display: inline-grid; }
+    .rotator > span { grid-area: 1 / 1; opacity: 0; transform: translateY(.35em); transition: opacity .6s ease, transform .6s ease; }
+    .rotator > span.on { opacity: 1; transform: none; transition-delay: .35s; }
+    .rotator > span.out { opacity: 0; transform: translateY(-.35em); transition-duration: .35s; }
+    @keyframes floaty { 50% { transform: translateY(-8px); } }
+    .floaty { animation: floaty 6s ease-in-out infinite; }
+    .floaty-2 { animation: floaty 7s ease-in-out 1.2s infinite; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    .marquee { animation: marquee 45s linear infinite; }
+    .marquee-wrap:hover .marquee { animation-play-state: paused; }
+    @keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(130,188,110,.6); } 100% { box-shadow: 0 0 0 10px rgba(130,188,110,0); } }
+    .live-dot { animation: pulse-ring 1.8s ease-out infinite; }
+    .no-scrollbar { scrollbar-width: none; } .no-scrollbar::-webkit-scrollbar { display: none; }
+    /* hero entrance, scroll cue, floating labels, success check */
+    .hero-in { opacity: 0; transform: translateY(24px); animation: hero-in 1s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: var(--d, 0s); }
+    @keyframes hero-in { to { opacity: 1; transform: none; } }
+    @keyframes cue { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+    .scroll-cue { animation: cue 2.2s ease-in-out infinite; }
+    .fl { position: relative; }
+    .fl .field { padding-top: 1.55rem; padding-bottom: .55rem; }
+    .fl label { position: absolute; left: 1rem; top: 1.05rem; color: rgb(21 32 25 / .55); pointer-events: none; transform-origin: left top; transition: transform .2s ease, color .2s ease; }
+    .fl .field:focus + label, .fl .field:not(:placeholder-shown) + label { transform: translateY(-.62rem) scale(.78); color: var(--color-brand); }
+    @keyframes pop { 0% { transform: scale(.4); opacity: 0; } 70% { transform: scale(1.08); } 100% { transform: none; opacity: 1; } }
+    .done-check { animation: pop .6s cubic-bezier(.2,.7,.2,1); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .marquee, .floaty, .floaty-2, .live-dot, .scroll-cue, .done-check { animation: none !important; }
+      .hero-in { opacity: 1; transform: none; animation: none; }
+      .rotator > span { transition: none; }
+    }
+  </style>
+
+</head>
+
+<body data-page="blog">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[90] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-cream">Skip to content</a>
+  <div id="scrollProgress" class="fixed inset-x-0 top-0 z-[70] h-[3px] origin-left scale-x-0 bg-leaf" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="siteHeader" class="fixed inset-x-0 top-0 z-50 transition-transform duration-500">
+    <!-- utility bar (desktop) -->
+    <div id="utilBar" class="hidden overflow-hidden bg-ink text-[13px] text-cream/75 transition-[max-height,opacity] duration-300 lg:block" style="max-height: 40px">
+      <div class="mx-auto flex h-10 max-w-7xl items-center justify-between gap-6 px-8">
+        <div class="flex items-center gap-5">
+          <span data-open-status="dark" class="inline-flex items-center gap-2 font-medium text-cream"></span>
+          <span class="h-4 w-px bg-white/15"></span>
+          <a href="#" data-live-href="https://maps.google.com/?cid=14914055006895519639" class="inline-flex items-center gap-1.5 hover:text-leaf">
+            <svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            6807 Tattersall Way, Birmingham, AL 35242
+          </a>
+          <span class="hidden h-4 w-px bg-white/15 xl:block"></span>
+          <span class="hidden xl:inline">New patients welcome · Most insurance accepted</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="../index.html#insurance" class="hover:text-leaf">Membership plan</a>
+          <a href="../faq.html" class="hover:text-leaf">FAQ</a>
+          <a href="../careers.html" class="hover:text-leaf">Careers</a>
+          <span class="h-4 w-px bg-white/15"></span>
+          <div class="flex gap-1" data-social="mini"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
+      <div id="navWrap" class="relative">
+        <div id="headerBar" class="mt-3 flex items-center justify-between gap-3 rounded-full bg-white/85 py-2 pl-4 pr-2 shadow-[0_10px_40px_-15px_rgba(21,32,25,.3)] ring-1 ring-ink/5 backdrop-blur-xl transition-shadow sm:pl-6">
+          <a href="../index.html" class="shrink-0" aria-label="Gooch Family Dental — home">
+            <img src="https://einstein-clients.imgix.net/5061/488481/original.png?auto=format&fit=max&w=406" alt="Gooch Family Dental — a different kind of dentistry" width="203" height="50" class="h-9 w-auto sm:h-11" />
+          </a>
+
+          <!-- Desktop nav with sliding indicator -->
+          <nav id="deskNav" class="relative hidden items-center xl:flex" aria-label="Primary">
+            <span id="navIndicator" class="absolute left-0 top-1/2 h-10 rounded-full bg-mist opacity-0 transition-all duration-300" aria-hidden="true"></span>
+            <button class="nav-link inline-flex items-center gap-1" data-mega="megaServices" aria-expanded="false" aria-controls="megaServices">
+              Services <svg class="size-4 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <button class="nav-link inline-flex items-center gap-1" data-mega="megaAbout" aria-expanded="false" aria-controls="megaAbout">
+              About <svg class="size-4 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <a href="../technology.html" class="nav-link" data-page="technology">Technology</a>
+            <a href="../gallery.html" class="nav-link" data-page="gallery">Gallery</a>
+            <a href="../testimonials.html" class="nav-link" data-page="testimonials">Reviews</a>
+          </nav>
+
+          <div class="flex items-center gap-2">
+            <a href="tel:+12059919892" class="hidden items-center gap-2 whitespace-nowrap rounded-full p-2.5 text-sm font-semibold ring-1 ring-ink/15 transition hover:bg-ink hover:text-cream sm:inline-flex md:pr-4 xl:pr-2.5 2xl:pr-4" aria-label="Call (205) 991-9892">
+              <span class="grid size-6 place-items-center rounded-full bg-mist text-ink"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+              <span class="hidden md:inline xl:hidden 2xl:inline">(205) 991-9892</span>
+            </a>
+            <a href="../contact.html#appointment" class="group btn bg-brand py-2 pl-5 pr-2 text-sm text-white hover:bg-brand-dark">
+              Book visit <span class="btn-arrow"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+            <button id="menuBtn" class="inline-flex size-11 items-center justify-center rounded-full bg-ink text-cream xl:hidden" aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
+              <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8h16M4 16h10"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- MEGA: Services -->
+        <div id="megaServices" class="mega" role="region" aria-label="Services menu">
+          <div class="grid gap-2 rounded-[2rem] bg-white p-3 shadow-[0_30px_80px_-20px_rgba(21,32,25,.35)] ring-1 ring-ink/5 lg:grid-cols-12">
+            <div class="grid gap-1 p-3 sm:grid-cols-3 lg:col-span-8">
+              <div>
+                <p class="px-3 pb-2 text-xs font-semibold uppercase tracking-[.18em] text-brand">General</p>
+                <a href="../services/general-dentistry.html" class="mega-link"><span class="font-semibold">Family dentistry</span><span class="block text-sm text-ink/60">Cleanings, exams &amp; X-rays</span></a>
+                <a href="../services/sedation-dentistry.html" class="mega-link"><span class="font-semibold">Sedation dentistry</span><span class="block text-sm text-ink/60">Nitrous &amp; oral conscious</span></a>
+                <a href="../services/sleep-apnea-treatment.html" class="mega-link"><span class="font-semibold">Sleep apnea</span><span class="block text-sm text-ink/60">Oral appliance therapy</span></a>
+                <a href="../services/tooth-extraction.html" class="mega-link"><span class="font-semibold">Tooth extraction</span><span class="block text-sm text-ink/60">Gentle, in-office</span></a>
+              </div>
+              <div>
+                <p class="px-3 pb-2 text-xs font-semibold uppercase tracking-[.18em] text-brand">Cosmetic</p>
+                <a href="../services/clear-aligners.html" class="mega-link"><span class="font-semibold">Invisalign®</span><span class="block text-sm text-ink/60">Discreet clear aligners</span></a>
+                <a href="../services/veneers.html" class="mega-link"><span class="font-semibold">Veneers</span><span class="block text-sm text-ink/60">Reshape &amp; refresh</span></a>
+                <a href="../services/teeth-whitening.html" class="mega-link"><span class="font-semibold">Teeth whitening</span><span class="block text-sm text-ink/60">A brighter smile, safely</span></a>
+                <a href="../services/botox.html" class="mega-link"><span class="font-semibold">Botox</span><span class="block text-sm text-ink/60">Therapeutic &amp; cosmetic</span></a>
+              </div>
+              <div>
+                <p class="px-3 pb-2 text-xs font-semibold uppercase tracking-[.18em] text-brand">Restorative</p>
+                <a href="../services/dental-crowns.html" class="mega-link"><span class="font-semibold">Same-day crowns</span><span class="block text-sm text-ink/60">CEREC® in one visit</span></a>
+                <a href="../services/dental-implants.html" class="mega-link"><span class="font-semibold">Dental implants</span><span class="block text-sm text-ink/60">3D-guided placement</span></a>
+                <a href="../services/dentures.html" class="mega-link"><span class="font-semibold">Dentures</span><span class="block text-sm text-ink/60">Natural-looking fit</span></a>
+                <a href="../services/root-canal.html" class="mega-link"><span class="font-semibold">Root canal</span><span class="block text-sm text-ink/60">Save the tooth</span></a>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 border-t border-ink/5 px-6 pb-3 pt-4 text-sm lg:order-last lg:col-span-12">
+              <span class="mr-1 font-semibold text-ink/50">Also:</span>
+              <a href="../services/orthodontics.html" class="rounded-full bg-cream px-3 py-1.5 hover:bg-mist">Orthodontics</a>
+              <a href="../services/all-on-4-dental-implants.html" class="rounded-full bg-cream px-3 py-1.5 hover:bg-mist">All-on-4® implants</a>
+              <a href="../services/cosmetic-dentistry.html" class="rounded-full bg-cream px-3 py-1.5 hover:bg-mist">Cosmetic dentistry</a>
+              <a href="../services/restorative-dentistry.html" class="rounded-full bg-cream px-3 py-1.5 hover:bg-mist">Restorative dentistry</a>
+              <a href="../services.html" class="ml-auto rounded-full bg-brand px-4 py-1.5 font-semibold text-white hover:bg-brand-dark">All services →</a>
+            </div>
+            <div class="flex flex-col justify-between rounded-[1.5rem] bg-ink p-6 text-cream lg:col-span-4">
+              <div>
+                <span class="inline-flex w-fit items-center gap-2 rounded-full bg-leaf px-3 py-1 text-xs font-semibold text-ink">Featured</span>
+                <p class="mt-4 font-display text-2xl leading-tight">Crowns in a single visit with CEREC®</p>
+                <p class="mt-2 text-sm text-cream/65">Designed and milled in-office — no temporary crown, no second appointment.</p>
+              </div>
+              <div class="mt-6 grid gap-2">
+                <a href="../index.html#technology" class="rounded-full bg-white/10 px-4 py-2.5 text-center text-sm font-semibold hover:bg-white/20">See our technology →</a>
+                <a href="../contact.html#appointment" class="rounded-full bg-leaf px-4 py-2.5 text-center text-sm font-semibold text-ink hover:bg-white">Book a visit</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MEGA: About -->
+        <div id="megaAbout" class="mega" role="region" aria-label="About menu">
+          <div class="ml-auto max-w-2xl rounded-[2rem] bg-white p-3 shadow-[0_30px_80px_-20px_rgba(21,32,25,.35)] ring-1 ring-ink/5">
+            <div class="grid gap-1 p-3 sm:grid-cols-2">
+              <a href="../about-the-staff.html" class="mega-link"><span class="font-semibold">Meet our team</span><span class="block text-sm text-ink/60">Five dentists, one family</span></a>
+              <a href="../index.html#first-visit" class="mega-link"><span class="font-semibold">Your first visit</span><span class="block text-sm text-ink/60">What to expect, step by step</span></a>
+              <a href="../gallery.html" class="mega-link"><span class="font-semibold">Before &amp; after gallery</span><span class="block text-sm text-ink/60">Real patients, real results</span></a>
+              <a href="../testimonials.html" class="mega-link"><span class="font-semibold">Patient testimonials</span><span class="block text-sm text-ink/60">Videos &amp; 1,500+ reviews</span></a>
+              <a href="../index.html#insurance" class="mega-link"><span class="font-semibold">Insurance &amp; payment</span><span class="block text-sm text-ink/60">Insurance, membership, CareCredit®</span></a>
+              <a href="../faq.html" class="mega-link"><span class="font-semibold">FAQ</span><span class="block text-sm text-ink/60">Answers before your visit</span></a>
+              <a href="../careers.html" class="mega-link"><span class="font-semibold">Careers</span><span class="block text-sm text-ink/60">Join a team that cares</span></a>
+              <a href="../blog.html" class="mega-link"><span class="font-semibold">Blog</span><span class="block text-sm text-ink/60">Tips from our dentists</span></a>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-3 rounded-[1.5rem] bg-mist px-5 py-4">
+              <p class="text-sm"><span class="font-semibold">New patients welcome</span> <span class="text-ink/60">— we'll greet you by name.</span></p>
+              <a href="../contact.html#appointment" class="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white hover:bg-brand-dark">Book a visit</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div id="drawer" class="fixed inset-0 z-[80] flex translate-x-full flex-col bg-cream transition-transform duration-500 xl:hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="flex items-center justify-between px-5 py-4">
+      <img src="https://einstein-clients.imgix.net/5061/488481/original.png?auto=format&fit=max&w=406" alt="Gooch Family Dental" class="h-10 w-auto" />
+      <button id="drawerClose" class="grid size-11 place-items-center rounded-full bg-ink text-cream" aria-label="Close menu">
+        <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="flex-1 overflow-y-auto px-5 pb-6" aria-label="Mobile">
+      <details class="group border-b border-ink/10">
+        <summary class="flex cursor-pointer items-center justify-between py-4 font-display text-3xl">Services <span class="grid size-9 place-items-center rounded-full bg-mist text-xl transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+        <div class="grid grid-cols-2 gap-2 pb-3 text-[15px]"><a href="../services/general-dentistry.html" class="rounded-xl bg-white px-3 py-2.5">General dentistry</a><a href="../services/sedation-dentistry.html" class="rounded-xl bg-white px-3 py-2.5">Sedation</a><a href="../services/clear-aligners.html" class="rounded-xl bg-white px-3 py-2.5">Invisalign®</a><a href="../services/veneers.html" class="rounded-xl bg-white px-3 py-2.5">Veneers</a><a href="../services/dental-crowns.html" class="rounded-xl bg-white px-3 py-2.5">Same-day crowns</a><a href="../services/dental-implants.html" class="rounded-xl bg-white px-3 py-2.5">Implants</a><a href="../services/all-on-4-dental-implants.html" class="rounded-xl bg-white px-3 py-2.5">All-on-4®</a><a href="../services/dentures.html" class="rounded-xl bg-white px-3 py-2.5">Dentures</a><a href="../services/root-canal.html" class="rounded-xl bg-white px-3 py-2.5">Root canal</a><a href="../services/sleep-apnea-treatment.html" class="rounded-xl bg-white px-3 py-2.5">Sleep apnea</a><a href="../services/teeth-whitening.html" class="rounded-xl bg-white px-3 py-2.5">Whitening</a><a href="../services/orthodontics.html" class="rounded-xl bg-white px-3 py-2.5">Orthodontics</a></div>
+        <a href="../services.html" class="mb-5 block rounded-xl bg-ink px-3 py-2.5 text-center text-[15px] font-semibold text-cream">All services →</a>
+      </details>
+      <details class="group border-b border-ink/10">
+        <summary class="flex cursor-pointer items-center justify-between py-4 font-display text-3xl">About <span class="grid size-9 place-items-center rounded-full bg-mist text-xl transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+        <div class="grid grid-cols-2 gap-2 pb-5 text-[15px]"><a href="../about-the-staff.html" class="rounded-xl bg-white px-3 py-2.5">Meet our team</a><a href="../index.html#first-visit" class="rounded-xl bg-white px-3 py-2.5">Your first visit</a><a href="../index.html#insurance" class="rounded-xl bg-white px-3 py-2.5">Insurance &amp; payment</a><a href="../faq.html" class="rounded-xl bg-white px-3 py-2.5">FAQ</a><a href="../careers.html" class="rounded-xl bg-white px-3 py-2.5">Careers</a><a href="../blog.html" class="rounded-xl bg-white px-3 py-2.5">Blog</a></div>
+      </details>
+      <a href="../technology.html" class="block border-b border-ink/10 py-4 font-display text-3xl">Technology</a>
+      <a href="../gallery.html" class="block border-b border-ink/10 py-4 font-display text-3xl">Gallery</a>
+      <a href="../testimonials.html" class="block border-b border-ink/10 py-4 font-display text-3xl">Reviews</a>
+    </nav>
+    <div class="border-t border-ink/10 bg-white px-5 pb-6 pt-4">
+      <div class="flex items-center justify-between">
+        <span data-open-status class="inline-flex items-center gap-2 rounded-full bg-mist px-3 py-1.5 text-xs font-semibold"></span>
+        <div class="flex gap-2" data-social="light"></div>
+      </div>
+      <div class="mt-4 grid grid-cols-2 gap-2 font-semibold">
+        <a href="tel:+12059919892" class="rounded-full bg-ink py-3.5 text-center text-cream">Call now</a>
+        <a href="../contact.html#appointment" class="rounded-full bg-brand py-3.5 text-center text-white">Book visit</a>
+      </div>
+    </div>
+  </div>
+
+  
+  <main id="main">
+
+    <section class="grain relative overflow-hidden bg-ink text-cream pb-14 pt-36 sm:pt-40 lg:pb-20 lg:pt-44">
+      <div class="pointer-events-none absolute -right-32 -top-32 size-[34rem] rounded-full bg-brand/35 blur-3xl" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-40 -left-32 size-[26rem] rounded-full bg-leaf/15 blur-3xl" aria-hidden="true"></div>
+      <div class="relative mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:items-center lg:px-8">
+        <div class="lg:col-span-10">
+          <nav aria-label="Breadcrumb" class="hero-in text-sm text-cream/60" style="--d:0s"><ol class="flex flex-wrap items-center gap-2">
+          <li><a href="../index.html" class="hover:text-leaf">Home</a></li>
+          <li aria-hidden="true">/</li><li><a href="../blog.html" class="hover:text-leaf">Blog</a></li><li aria-hidden="true">/</li><li><span class="text-cream/90" aria-current="page">SureSmile vs. Invisalign: What Is the Difference?</span></li>
+        </ol></nav>
+          <p class="hero-in eyebrow-dark mt-8" style="--d:.05s">Gooch Family Dental blog</p>
+          <h1 class="hero-in mt-4 font-display text-[2.6rem] leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl" style="--d:.1s">SureSmile vs. Invisalign: What Is the Difference?</h1>
+          <p class="hero-in mt-5 text-sm text-cream/60" style="--d:.15s">By Gooch Dental on August 02, 2023</p>
+          
+          
+          <div class="hero-in" style="--d:.35s"><div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <a href="../contact.html#appointment" class="group btn justify-between bg-leaf text-ink hover:bg-white py-2 pl-7 pr-2 sm:justify-center">Book your visit <span class="grid size-10 place-items-center rounded-full bg-ink text-cream"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a href="tel:+12059919892" class="btn glass text-cream hover:bg-white hover:text-ink px-7 py-3.5"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (205) 991-9892</a>
+        </div></div>
+        </div>
+        
+      </div>
+    </section><div class="bg-cream px-4 pt-10 sm:px-6 lg:px-8"><div class="mx-auto overflow-hidden rounded-[2.5rem]" style="max-width:min(64rem, 4608px)"><img src="https://d3b3by4navws1f.cloudfront.net/351429749.jpg" alt="" class="w-full object-cover" style="aspect-ratio:1.500" /></div></div>
+    <section class="bg-cream py-16 lg:py-24">
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <aside class="lg:col-span-4">
+          <div class="space-y-4 lg:sticky lg:top-32">
+            <a href="../blog.html" class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold ring-1 ring-ink/10 hover:bg-mist">← All articles</a>
+            <nav aria-label="On this page" class="hidden rounded-[2rem] bg-white p-6 ring-1 ring-ink/5 lg:block"><p class="text-xs font-semibold uppercase tracking-[.18em] text-brand">On this page</p><ol class="mt-4 space-y-1 text-sm"><li><a href="#sec-1" class="block rounded-xl px-3 py-2 text-ink/70 hover:bg-mist hover:text-ink">Aligner Materials</a></li><li><a href="#sec-2" class="block rounded-xl px-3 py-2 text-ink/70 hover:bg-mist hover:text-ink">Degree of Correction Provided</a></li><li><a href="#sec-3" class="block rounded-xl px-3 py-2 text-ink/70 hover:bg-mist hover:text-ink">Similarities Between Invisalign and SureSmile</a></li><li><a href="#sec-4" class="block rounded-xl px-3 py-2 text-ink/70 hover:bg-mist hover:text-ink">Send Us a Message</a></li></ol></nav>
+            <div class="rounded-[2rem] bg-ink p-6 text-cream"><p class="font-display text-2xl leading-tight">Questions? We're happy to help.</p><a href="tel:+12059919892" class="mt-4 inline-flex rounded-full bg-leaf px-5 py-2.5 text-sm font-semibold text-ink hover:bg-white">Call (205) 991-9892</a></div>
+          </div>
+        </aside>
+        <article class="space-y-10 lg:col-span-8"><div class="[overflow-wrap:anywhere] space-y-5 text-lg leading-relaxed text-ink/75"><p>Malocclusion problems compromise oral functions, make oral care more difficult, and detract from the beauty of the smile. Despite the issues associated with a misaligned bite, many people hesitate to undergo orthodontic treatment because they dread the bulky feel and appearance of traditional metal braces.</p>
+<p>Invisalign and SureSmile® are two alternatives to braces. Both treatments use virtually invisible aligners to correct the bite over time. Although the procedures are similar, there are differences between SureSmile and Invisalign. Dentists at Gooch Family Dental discuss what differentiates the two treatments and why we offer SureSmile exclusively to our Birmingham, AL, dental patients.</p></div>
+<section id="sec-1" class="scroll-mt-32 border-t border-ink/10 pt-10">
+          <h2 class="font-display text-3xl leading-tight sm:text-4xl">Aligner Materials</h2>
+          <div class="mt-5 [overflow-wrap:anywhere] space-y-5 text-lg leading-relaxed text-ink/75"><p>Both Invisalign and SureSmile use a series of clear aligners to gradually shift the position of the teeth and jaw. The aligners look similar (both are nearly invisible to the naked eye), and both fit smoothly and comfortably against the teeth and gums.</p>
+<p>Despite looking and feeling the same, Invisalign aligners and SureSmile aligners are made of different materials. Invisalign aligners are fabricated using a plastic known as SmartTrack®. SureSmile uses a plastic known as Essix ACE. Invisalign aligners tend to be better suited to minor adjustments because the aligners’ movement is more predictable, but SureSmile is more effective for advanced malocclusion problems, which is why we prefer it for our Birmingham patients.</p></div>
+          
+          
+        </section>
+<section id="sec-2" class="scroll-mt-32 border-t border-ink/10 pt-10">
+          <h2 class="font-display text-3xl leading-tight sm:text-4xl">Degree of Correction Provided</h2>
+          <div class="mt-5 [overflow-wrap:anywhere] space-y-5 text-lg leading-relaxed text-ink/75"><p>The most significant difference between Invisalign and SureSmile is the degree of correction provided. Invisalign and SureSmile can both correct many of the same malocclusion problems as traditional braces, including:</p>
+<ul class="grid gap-3 sm:grid-cols-2"><li class="flex gap-3 rounded-2xl bg-white ring-ink/5 p-4 ring-1"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-leaf-soft text-brand" aria-hidden="true"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span><span>Gapped teeth</span></li><li class="flex gap-3 rounded-2xl bg-white ring-ink/5 p-4 ring-1"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-leaf-soft text-brand" aria-hidden="true"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span><span>Crooked teeth</span></li><li class="flex gap-3 rounded-2xl bg-white ring-ink/5 p-4 ring-1"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-leaf-soft text-brand" aria-hidden="true"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span><span>Overcrowded teeth</span></li><li class="flex gap-3 rounded-2xl bg-white ring-ink/5 p-4 ring-1"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-leaf-soft text-brand" aria-hidden="true"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span><span>Misaligned bite</span></li><li class="flex gap-3 rounded-2xl bg-white ring-ink/5 p-4 ring-1"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-leaf-soft text-brand" aria-hidden="true"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span><span>Underbite</span></li><li class="flex gap-3 rounded-2xl bg-white ring-ink/5 p-4 ring-1"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-leaf-soft text-brand" aria-hidden="true"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span><span>Overbite</span></li><li class="flex gap-3 rounded-2xl bg-white ring-ink/5 p-4 ring-1"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-leaf-soft text-brand" aria-hidden="true"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span><span>Crossbite</span></li><li class="flex gap-3 rounded-2xl bg-white ring-ink/5 p-4 ring-1"><span class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-leaf-soft text-brand" aria-hidden="true"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span><span>Open bite</span></li></ul>
+<p>Although each treatment addresses the abovementioned concerns, Invisalign is limited in the degree of correction provided. SureSmile is offered exclusively at our Birmingham dental practice because it is more effective than Invisalign at correcting severe malocclusion problems such as pronounced overbites and large gaps between the teeth.</p></div>
+          
+          
+        </section>
+<section id="sec-3" class="scroll-mt-32 border-t border-ink/10 pt-10">
+          <h2 class="font-display text-3xl leading-tight sm:text-4xl">Similarities Between Invisalign and SureSmile</h2>
+          <div class="mt-5 [overflow-wrap:anywhere] space-y-5 text-lg leading-relaxed text-ink/75"><p>While differences exist between Invisalign and SureSmile, there are also a few similarities.</p>
+<h3 class="pt-2 text-xl font-semibold text-ink">Ease of Care</h3>
+<p>One thing that Invisalign and SureSmile aligners have in common is their ease of care. Both types of aligners are removable, so they can be taken out when a patient eats, drinks, brushes, or flosses. Not only does this make oral hygiene habits easier, but it helps to prevent discoloration that could develop if foods or beverages got trapped between the teeth and aligner trays.</p>
+<h3 class="pt-2 text-xl font-semibold text-ink">Treatment Timeline</h3>
+<p>Throughout Invisalign and SureSmile treatment, patients progress through a series of aligner trays. Each set of aligners fits slightly different to promote necessary movement. Typical treatment plans for both Invisalign and SureSmile last 12 to 18 months, however, this can vary based on the patient’s individual case and may be shorter or longer in duration.</p></div>
+          
+          
+        </section>
+<section id="sec-4" class="scroll-mt-32 border-t border-ink/10 pt-10">
+          <h2 class="font-display text-3xl leading-tight sm:text-4xl">Send Us a Message</h2>
+          <div class="mt-5 [overflow-wrap:anywhere] space-y-5 text-lg leading-relaxed text-ink/75"><p>SureSmile is a discreet and comfortable braces alternative that can correct minor to advanced malocclusion problems. If you are interested in learning more about SureSmile and whether you are an ideal candidate for treatment, send us a message and request an appointment at Gooch Family Dental.</p></div>
+          
+          
+        </section></article>
+      </div>
+    </section>
+    <section class="bg-sand py-20"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><h2 class="h2">Keep reading</h2><div class="mt-10 grid gap-4 md:grid-cols-3"><a href="../blog/5-myths-about-all-on-4-dental-220702.html" data-text class="reveal group flex flex-col overflow-hidden rounded-[2rem] bg-white ring-1 ring-ink/5 transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="overflow-hidden bg-mist"><img src="https://einstein-clients.imgix.net/5061/473579/original.jpg?auto=format&amp;fit=crop&amp;crop=faces,entropy&amp;w=900&amp;h=563&amp;q=80" alt="" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-105" /></div>
+            <div class="flex flex-1 flex-col p-6"><p class="text-xs font-semibold uppercase tracking-wider text-brand"></p><h3 class="mt-2 font-display text-2xl leading-tight">5 Myths About All-on-4 Dental Implants, Busted</h3><p class="mt-3 line-clamp-3 flex-1 text-sm text-ink/65">Think All-on-4 is only for older people, too painful, or not worth the cost? In this article, I'll bust the five myths that keep patients from a fixed, natural-looking new smile.
+</p><span class="mt-5 text-sm font-semibold text-brand">Read article →</span></div>
+          </a><a href="../blog/is-there-an-ideal-age-215567.html" data-text class="reveal group flex flex-col overflow-hidden rounded-[2rem] bg-white ring-1 ring-ink/5 transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="overflow-hidden bg-mist"><img src="https://einstein-assets.imgix.net/couple_1779161087.jpg?auto=format&amp;fit=crop&amp;crop=faces,entropy&amp;w=900&amp;h=563&amp;q=80" alt="" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-105" /></div>
+            <div class="flex flex-1 flex-col p-6"><p class="text-xs font-semibold uppercase tracking-wider text-brand"></p><h3 class="mt-2 font-display text-2xl leading-tight">Is There an Ideal Age to Get Dental Implants?</h3><p class="mt-3 line-clamp-3 flex-1 text-sm text-ink/65">Tooth loss affects individuals of all ages, but some patients wonder if there is an ideal age for getting dental implants. Find out as we discuss dental implants and age.
+</p><span class="mt-5 text-sm font-semibold text-brand">Read article →</span></div>
+          </a><a href="../blog/how-safe-is-dental-sedation-215441.html" data-text class="reveal group flex flex-col overflow-hidden rounded-[2rem] bg-white ring-1 ring-ink/5 transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="overflow-hidden bg-mist"><img src="https://s3.amazonaws.com/einstein-blog-live/uploads/production/images/64756/Sedation.jpg" alt="" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-105" /></div>
+            <div class="flex flex-1 flex-col p-6"><p class="text-xs font-semibold uppercase tracking-wider text-brand">May 01, 2024</p><h3 class="mt-2 font-display text-2xl leading-tight">How Safe Is Dental Sedation? A Dentist Offers Answers</h3><p class="mt-3 line-clamp-3 flex-1 text-sm text-ink/65">Explore sedation dentistry, its safety, and any potential side effects to be mindful of before seeking this service.
+</p><span class="mt-5 text-sm font-semibold text-brand">Read article →</span></div>
+          </a></div></div></section>
+  </main>
+
+  <div id="lightbox" hidden class="fixed inset-0 z-[95] grid place-items-center bg-ink/95 p-4 backdrop-blur" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <div id="lbStage" class="grid w-full place-items-center"></div>
+    <p class="absolute inset-x-0 bottom-6 px-16 text-center text-sm text-cream/80"><span id="lbCap"></span> <span id="lbCount" class="ml-2 text-cream/50"></span></p>
+    <button id="lbClose" class="absolute right-4 top-4 grid size-12 place-items-center rounded-full bg-white/10 text-2xl text-cream hover:bg-white/20" aria-label="Close">×</button>
+    <button id="lbPrev" class="absolute left-3 top-1/2 grid size-12 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-cream hover:bg-white/20" aria-label="Previous">←</button>
+    <button id="lbNext" class="absolute right-3 top-1/2 grid size-12 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-cream hover:bg-white/20" aria-label="Next">→</button>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-ink px-4 pb-28 pt-16 text-cream sm:px-6 lg:px-8 lg:pb-10">
+    <div class="mx-auto max-w-7xl">
+      <div class="grain relative overflow-hidden rounded-[2.5rem] bg-brand p-8 sm:p-12 lg:flex lg:items-center lg:justify-between lg:gap-10">
+        <div class="pointer-events-none absolute -right-20 -top-20 size-80 rounded-full bg-leaf/40 blur-3xl" aria-hidden="true"></div>
+        <div class="relative">
+          <p class="font-display text-4xl leading-tight sm:text-5xl">Ready for a different<br class="hidden sm:block" /> kind of dentistry?</p>
+          <p class="mt-3 text-white/80">New patients welcome — we'll greet you by name.</p>
+        </div>
+        <div class="relative mt-8 flex flex-wrap gap-3 lg:mt-0">
+          <a href="../contact.html#appointment" class="btn bg-cream px-7 py-4 text-ink hover:bg-white">Book your visit</a>
+          <a href="tel:+12059919892" class="btn px-7 py-4 text-white ring-1 ring-white/40 hover:bg-white/10">(205) 991-9892</a>
+        </div>
+      </div>
+
+      <div class="grid gap-10 border-b border-white/10 py-14 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <img src="https://einstein-clients.imgix.net/5061/488480/original.png?auto=format&fit=max&w=406" alt="Gooch Family Dental" width="203" height="57" class="h-14 w-auto" loading="lazy" />
+          <p class="mt-6 max-w-sm font-display text-2xl leading-snug">Family, cosmetic &amp; restorative dentistry in Birmingham, Alabama.</p>
+          <div class="mt-6 flex gap-2" data-social="dark"></div>
+        </div>
+        <div class="md:col-span-3">
+          <h2 class="text-sm font-semibold uppercase tracking-wider text-leaf">Visit</h2>
+          <address class="mt-4 not-italic text-cream/75">6807 Tattersall Way<br />Birmingham, AL 35242</address>
+          <a href="tel:+12059919892" class="mt-2 block text-cream/75 hover:text-leaf">(205) 991-9892</a>
+          <p class="mt-4 text-sm text-cream/60">Mon–Thu 7:30–5 · Fri 7:30–4</p>
+        </div>
+        <div class="md:col-span-2">
+          <h2 class="text-sm font-semibold uppercase tracking-wider text-leaf">Explore</h2>
+          <ul class="mt-4 space-y-2 text-cream/75">
+            <li><a href="../services.html" class="hover:text-leaf">Services</a></li>
+            <li><a href="../technology.html" class="hover:text-leaf">Technology</a></li>
+            <li><a href="../about-the-staff.html" class="hover:text-leaf">Our team</a></li>
+            <li><a href="../gallery.html" class="hover:text-leaf">Gallery</a></li>
+            <li><a href="../testimonials.html" class="hover:text-leaf">Testimonials</a></li>
+            <li><a href="../blog.html" class="hover:text-leaf">Blog</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-2">
+          <h2 class="text-sm font-semibold uppercase tracking-wider text-leaf">Patients</h2>
+          <ul class="mt-4 space-y-2 text-cream/75">
+            <li><a href="../contact.html" class="hover:text-leaf">Contact &amp; booking</a></li>
+            <li><a href="../faq.html" class="hover:text-leaf">FAQ</a></li>
+            <li><a href="#" data-live-href="https://member.kleer.com/?slug=NZ6W" class="hover:text-leaf">Membership plan</a></li>
+            <li><a href="#" data-live-href="https://carecredit.com/go/XJV477" class="hover:text-leaf">CareCredit</a></li>
+            <li><a href="../careers.html" class="hover:text-leaf">Careers</a></li>
+            <li><a href="../privacy-policy.html" class="hover:text-leaf">Privacy policy</a></li>
+            <li><a href="../accessibility-statement.html" class="hover:text-leaf">Accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="flex flex-col justify-between gap-3 pt-8 text-xs text-cream/50 sm:flex-row">
+        <p>© 2008–<span id="yr"></span> Gooch Family Dental. *Results are not guaranteed, may not be permanent, and can vary per individual.</p>
+        <p>Redesign concept — static demo</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="../index.html" id="toTop" class="fixed bottom-24 right-4 z-40 grid size-12 place-items-center rounded-full bg-white text-ink opacity-0 shadow-xl ring-1 ring-ink/10 transition hover:bg-ink hover:text-cream lg:bottom-6 lg:right-6" aria-label="Back to top" style="pointer-events:none">
+    <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </a>
+
+  <nav class="fixed inset-x-3 bottom-3 z-40 grid grid-cols-3 gap-2 rounded-full bg-ink/95 p-1.5 text-sm font-semibold text-cream shadow-2xl ring-1 ring-white/10 backdrop-blur lg:hidden" aria-label="Quick actions">
+    <a href="tel:+12059919892" class="rounded-full py-3 text-center hover:bg-white/10">Call</a>
+    <a href="#" data-live-href="https://maps.google.com/?cid=14914055006895519639" class="rounded-full py-3 text-center hover:bg-white/10">Directions</a>
+    <a href="../contact.html#appointment" class="rounded-full bg-brand py-3 text-center text-white">Book</a>
+  </nav>
+
+  
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>
