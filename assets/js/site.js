@@ -7,11 +7,11 @@
     const SERVICES = [['Cleaning & exam', '🪥'], ['Tooth pain / emergency', '⚡'], ['Same-day CEREC crown', '👑'], ['Dental implants', '🦷'], ['Invisalign / orthodontics', '😁'], ['Whitening / veneers', '✨'], ['Sedation consultation', '😌'], ['Sleep apnea', '😴'], ['Something else', '💬']];
     $$('[data-service-options]').forEach(sel => sel.innerHTML = SERVICES.map(([s]) => `<option>${s}</option>`).join(''));
 
-    // ---- Social icons (placeholders until approval; real URLs kept in data-live-href)
+    // ---- Social icons (live accounts)
     const SOCIAL = [
       { name: 'Facebook', live: 'https://www.facebook.com/GoochDDS', path: 'M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.9c0-.6.4-.9 1-.9z' },
       { name: 'Instagram', live: 'https://www.instagram.com/goochfamilydental', path: 'M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm4.9-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 3.6c2.7 0 3 0 4.1.1 2.7.1 4 1.4 4.1 4.1.1 1.1.1 1.4.1 4.2s0 3-.1 4.1c-.1 2.7-1.4 4-4.1 4.1-1.1.1-1.4.1-4.1.1s-3 0-4.2-.1c-2.7-.1-4-1.4-4.1-4.1C3.6 15 3.6 14.7 3.6 12s0-3 .1-4.2C3.8 5.1 5.1 3.8 7.8 3.7 9 3.6 9.3 3.6 12 3.6zM12 2c-2.7 0-3.1 0-4.2.1C4.2 2.2 2.2 4.2 2.1 7.8 2 8.9 2 9.3 2 12s0 3.1.1 4.2c.1 3.6 2.1 5.6 5.7 5.7 1.1.1 1.5.1 4.2.1s3.1 0 4.2-.1c3.6-.1 5.6-2.1 5.7-5.7.1-1.1.1-1.5.1-4.2s0-3.1-.1-4.2c-.1-3.6-2.1-5.6-5.7-5.7C15.1 2 14.7 2 12 2z' },
-      { name: 'Google reviews', live: 'https://maps.google.com/?cid=14914055006895519639', path: 'M21.4 10.2H12v3.9h5.4c-.5 2.4-2.6 3.9-5.4 3.9a6 6 0 1 1 3.9-10.6l2.9-2.8A10 10 0 1 0 12 22c5.8 0 9.6-4 9.6-9.8 0-.7 0-1.3-.2-2z' }
+      { name: 'Google reviews', live: 'https://www.google.com/maps?cid=14914055006895519639', path: 'M21.4 10.2H12v3.9h5.4c-.5 2.4-2.6 3.9-5.4 3.9a6 6 0 1 1 3.9-10.6l2.9-2.8A10 10 0 1 0 12 22c5.8 0 9.6-4 9.6-9.8 0-.7 0-1.3-.2-2z' }
     ];
     const SOCIAL_STYLE = {
       dark: 'social bg-white/10 text-cream hover:bg-leaf hover:text-ink',
@@ -20,7 +20,7 @@
     };
     $$('[data-social]').forEach(box => {
       const mini = box.dataset.social === 'mini';
-      box.innerHTML = SOCIAL.map(s => `<a href="#" data-live-href="${s.live}" aria-label="${s.name}" class="${SOCIAL_STYLE[box.dataset.social]}"><svg class="${mini ? 'size-3.5' : 'size-[18px]'}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${s.path}"/></svg></a>`).join('');
+      box.innerHTML = SOCIAL.map(s => `<a href="${s.live}" target="_blank" rel="noopener" aria-label="${s.name}" class="${SOCIAL_STYLE[box.dataset.social]}"><svg class="${mini ? 'size-3.5' : 'size-[18px]'}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${s.path}"/></svg></a>`).join('');
     });
 
     // ---- Design-approval build: placeholder links do nothing (no jump to top)
